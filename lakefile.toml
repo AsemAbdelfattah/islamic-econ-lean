@@ -1,0 +1,22 @@
+name = "IslamicEcon"
+version = "0.1.0"
+description = "Claims from classic papers in Islamic economics, checked in Lean 4 against the original text"
+license = "Apache-2.0"
+keywords = ["economics", "Islamic economics", "Islamic banking", "formal verification"]
+defaultTargets = ["IslamicEcon"]
+
+[leanOptions]
+pp.unicode.fun = true # pretty-prints `fun a ↦ b`
+relaxedAutoImplicit = false
+weak.linter.mathlibStandardSet = true
+weak.linter.style.header = false # no Mathlib copyright header needed
+maxSynthPendingDepth = 3
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.37.0-rc2"
+
+# One file per paper. `lake build` builds them all.
+[[lean_lib]]
+name = "IslamicEcon"

@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use these formalizations, please cite them as below."
+type: software
+title: "Islamic Economics in Lean 4"
+abstract: "Claims from published work in Islamic economics, checked in Lean 4 against the original text. The first entry formalizes Mohsin S. Khan, 'Islamic Interest-Free Banking: A Theoretical Analysis', IMF Staff Papers 33(1), 1986, pp. 1-27."
+authors:
+  - family-names: Abdelfattah
+    given-names: Asem
+version: 0.1.0
+date-released: 2026-12-11
+repository-code: "https://github.com/AsemAbdelfattah/islamic-econ-lean"
+license: Apache-2.0
+keywords:
+  - Lean 4
+  - formal verification
+  - Islamic economics
+  - Islamic banking
+  - profit and loss sharing
